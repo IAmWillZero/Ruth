@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivienda unifamiliar de dos niveles · Ruth Stefany Chávez Caururo</title>
+<meta name="description" content="Presentación académica de Expresión Gráfica (UCV): vivienda unifamiliar de dos niveles con láminas A-01 a A-04, renders, modelo 3D y recorrido en video.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar" aria-label="Controles de la presentación">
+    <button class="tb-btn" id="btn-index" aria-haspopup="dialog" aria-controls="index-panel" title="Índice (I)">☰ <span>Índice</span></button>
+    <div class="tb-section" id="section-label" aria-live="polite"></div>
+    <div class="tb-right">
+      <button class="tb-btn tb-timer" id="btn-timer" title="Cronómetro (T) · clic para reiniciar" hidden>00:00</button>
+      <button class="tb-btn" id="btn-motion" aria-pressed="false" title="Reducir animaciones">◐ <span>Movimiento</span></button>
+      <button class="tb-btn" id="btn-help" aria-haspopup="dialog" title="Atajos de teclado (?)">? <span>Ayuda</span></button>
+      <span class="tb-count" id="counter" aria-live="polite">1 / 14</span>
+      <button class="tb-btn" id="btn-restart" title="Volver a la portada">⟲ <span>Inicio</span></button>
+      <button class="tb-btn" id="btn-fs" title="Pantalla completa (F)">⛶ <span>Pantalla completa</span></button>
+    </div>
+  </header>
+
+  <main class="stage-wrap">
+    <div class="stage" id="stage" aria-roledescription="presentación">
+      <div class="section-flash" id="section-flash" aria-hidden="true"><span class="sf-num"></span><span class="sf-name"></span></div>
+
+      <section class="slide s-cover" data-section="Proyecto" data-title="Portada">
+        <img class="cover-bg" src="assets/renders/fachada-frontal-diurna.webp" alt="Render de la fachada principal de la vivienda, de día">
+        <div class="cover-shade"></div>
+        <div class="cover-text">
+          <p class="kicker">Expresión Gráfica (2026-II) · TP03</p>
+          <h1 class="reveal-title"><span class="line"><span>Vivienda unifamiliar</span></span><span class="line"><span>de dos niveles</span></span></h1>
+          <span class="accent-rule" aria-hidden="true"></span>
+          <p class="cover-sub">Universidad César Vallejo · Escuela Profesional de Ingeniería Civil</p>
+          <div class="cover-team">
+            <p><strong>Ruth Stefany Chávez Caururo</strong></p>
+            <p>Docente del curso: M.Ss. Maribel Marcela Noriega Falcón · Diciembre de 2026</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide s-split" data-section="Proyecto" data-title="Contexto y propuesta">
+        <div class="col text">
+          <h2>Vivienda en lote medianero</h2>
+          <p class="lead">La vivienda se desarrolla en dos niveles sobre un lote medianero de 8.00 x 23.00 m.</p>
+          <p>Se conserva la propuesta arquitectónica aprobada: garaje e ingreso con jardín frontal, oficina independiente, cocina, sala y comedor integrados hacia la terraza posterior, y cuatro dormitorios en el segundo nivel.</p>
+        </div>
+        <figure class="col media">
+          <img src="assets/renders/perspectiva-general.webp" alt="Perspectiva general del modelo 3D" data-zoom>
+          <figcaption>Perspectiva general</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide s-data" data-section="Proyecto" data-title="Características del proyecto">
+        <p class="kicker">Características</p>
+        <h2>Áreas y programa</h2>
+        <div class="stats">
+          <div class="stat"><span class="num">184.00</span><span class="unit">m²</span><span class="lbl">Lote 8.00 × 23.00 m</span></div>
+          <div class="stat"><span class="num">236.57</span><span class="unit">m²</span><span class="lbl">Área techada (123.60 + 112.97)</span></div>
+          <div class="stat"><span class="num">33</span><span class="unit">%</span><span class="lbl">Área libre · 60.40 m²</span></div>
+          <div class="stat"><span class="num">2</span><span class="unit"></span><span class="lbl">Niveles + azotea · entrepiso 2.80 m</span></div>
+        </div>
+        <div class="two">
+          <div><h3>Primer nivel</h3><p>Frente: garaje (3.20 x 5.07 m, portón PT01 de 3.20 m) e ingreso con jardín frontal hacia la puerta principal P01. Interior: oficina con ventana V04 hacia el patio de lavandería, baño, escalera, y cocina, sala y comedor integrados con salida a la terraza posterior.</p></div>
+          <div><h3>Segundo nivel</h3><p>Dormitorio principal con baño principal; dormitorios 02, 03 y 04; sala de estar con pasadizo; baño común ventilado por ducto exclusivo hasta la azotea; vacío sobre la terraza posterior.</p></div>
+        </div>
+        <p class="foot">Garaje para 1 vehículo (3.20 x 5.07 m)</p>
+      </section>
+
+      <section class="slide s-sheet" data-section="Arquitectura" data-title="Planta del primer nivel">
+        <figure class="sheet compare" data-compare><img class="cmp-item is-on" src="assets/planos/A-01.webp" alt="Lámina A-01, planta del primer nivel" data-zoom><img class="cmp-item" src="assets/renders/nivel-1-3d.webp" alt="Modelo 3D · 1.er nivel" data-zoom loading="lazy"><div class="cmp-tabs" role="group" aria-label="Comparar lámina y modelo 3D (C)"><button type="button" aria-pressed="true">Lámina A-01</button><button type="button" aria-pressed="false">Modelo 3D · 1.er nivel</button></div></figure>
+        <aside class="side">
+          <p class="kicker">A-01 · A2 1:50</p>
+          <h2>Planta del primer nivel</h2>
+          <p>Frente: garaje (3.20 x 5.07 m, portón PT01 de 3.20 m) e ingreso con jardín frontal hacia la puerta principal P01. Interior: oficina con ventana V04 hacia el patio de lavandería, baño, escalera, y cocina, sala y comedor integrados con salida a la terraza posterior.</p>
+          <p class="hint">Clic en la lámina para ampliarla · <kbd>C</kbd> alterna lámina y modelo 3D.</p>
+        </aside>
+      </section>
+
+      <section class="slide s-sheet" data-section="Arquitectura" data-title="Planta del segundo nivel">
+        <figure class="sheet compare" data-compare><img class="cmp-item is-on" src="assets/planos/A-02.webp" alt="Lámina A-02, planta del segundo nivel" data-zoom><img class="cmp-item" src="assets/renders/nivel-2-3d.webp" alt="Modelo 3D · 2.º nivel" data-zoom loading="lazy"><div class="cmp-tabs" role="group" aria-label="Comparar lámina y modelo 3D (C)"><button type="button" aria-pressed="true">Lámina A-02</button><button type="button" aria-pressed="false">Modelo 3D · 2.º nivel</button></div></figure>
+        <aside class="side">
+          <p class="kicker">A-02 · A2 1:50</p>
+          <h2>Planta del segundo nivel</h2>
+          <p>Dormitorio principal con baño principal; dormitorios 02, 03 y 04; sala de estar con pasadizo; baño común ventilado por ducto exclusivo hasta la azotea; vacío sobre la terraza posterior.</p>
+          <p class="hint">Clic en la lámina para ampliarla · <kbd>C</kbd> alterna lámina y modelo 3D.</p>
+        </aside>
+      </section>
+
+      <section class="slide s-split" data-section="Arquitectura" data-title="Zonificación">
+        <div class="col text">
+          <p class="kicker">Zonificación</p>
+          <h2>Zonas y circulación</h2>
+          <p>Zona de acceso (garaje, ingreso y jardín frontal) en el frente; zona de trabajo (oficina) y de servicio (baño, patio de lavandería) en la franja central; zona social integrada (cocina, sala, comedor) hacia la terraza posterior; zona íntima en el segundo nivel.</p>
+          <p>La circulación vertical es una escalera de dos tramos de 8 contrapasos con descanso a +1.40 m. En el segundo nivel la sala de estar y el pasadizo distribuyen a los cuatro dormitorios y al baño común.</p>
+        </div>
+        <figure class="col media">
+          <img src="assets/renders/nivel-1-3d.webp" alt="Primer nivel del modelo 3D" data-zoom>
+          <figcaption>Primer nivel</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide s-sheet" data-section="Arquitectura" data-title="Cortes">
+        <figure class="sheet compare" data-compare><img class="cmp-item is-on" src="assets/planos/A-03.webp" alt="Lámina A-03, cortes" data-zoom><img class="cmp-item" src="assets/renders/corte-longitudinal.webp" alt="Corte 3D" data-zoom loading="lazy"><div class="cmp-tabs" role="group" aria-label="Comparar lámina y modelo 3D (C)"><button type="button" aria-pressed="true">Lámina A-03</button><button type="button" aria-pressed="false">Corte 3D</button></div></figure>
+        <aside class="side">
+          <p class="kicker">A-03 · A2 1:50</p>
+          <h2>Cortes</h2>
+          <p>Cortes longitudinal y transversal con niveles de piso terminado, losas de 0.20 m y la escalera de dos tramos.</p>
+          <p class="hint">Clic en la lámina para ampliarla · <kbd>C</kbd> alterna lámina y modelo 3D.</p>
+        </aside>
+      </section>
+
+      <section class="slide s-sheet" data-section="Técnica" data-title="Elevaciones y cuadros">
+        <figure class="sheet"><img src="assets/planos/A-04.webp" alt="Lámina A-04, elevaciones y cuadros" data-zoom></figure>
+        <aside class="side">
+          <p class="kicker">A-04 · A2 1:50</p>
+          <h2>Elevaciones y cuadros</h2>
+          <p>Elevaciones frontal y posterior, cuadro de áreas, vanos y mobiliario.</p>
+          <div class="thumbs">
+            <img src="assets/renders/fachada-frontal-diurna.webp" alt="Render de la fachada principal" data-zoom>
+            <img src="assets/renders/fachada-posterior.webp" alt="Render de la fachada posterior" data-zoom>
+          </div>
+        </aside>
+      </section>
+
+      <section class="slide s-table" data-section="Técnica" data-title="Criterios técnicos y RNE">
+        <p class="kicker">Criterios técnicos</p>
+        <h2>Verificación con el Reglamento Nacional de Edificaciones</h2>
+        <table class="rne compact">
+          <thead><tr><th>Criterio</th><th>Requisito</th><th>Proyecto</th><th>Estado</th></tr></thead>
+          <tbody>
+<tr><td>Estacionamiento individual</td><td>A.010 (RM 191-2021-VIVIENDA) art. 54, Cuadro 03: 2.70 x 5.00 m, h 2.10 m</td><td>3.20 x 5.07 m; h libre 2.40 m (portón)</td><td class="st-ok">CUMPLE (geométrico)</td></tr>
+<tr><td>Ingreso vehicular</td><td>A.010 art. 53.1 a: 3.00 m entre paramentos (vivienda)</td><td>Vano 3.20 m</td><td class="st-ok">CUMPLE (geométrico)</td></tr>
+<tr><td>Escalera</td><td>A.010 art. 23.2; A.020 art. 15.1</td><td>16 CP 0.175 / P 0.25 / descanso +1.40</td><td class="st-ok">CUMPLE (geométrico)</td></tr>
+<tr><td>Puertas</td><td>A.020 (RM 188-2021-VIVIENDA) art. 12.2, Cuadro 06: 0.90 / 0.80 / 0.70 m; h 2.10</td><td>P01 1.05; ambientes 0.80-1.00; h 2.10</td><td class="st-ok">CUMPLE (geométrico)</td></tr>
+<tr><td>Pasajes interiores</td><td>A.020 art. 13: 0.90 m</td><td>Paso libre ≥ 0.90 m hasta cada puerta</td><td class="st-ok">CUMPLE (geométrico)</td></tr>
+<tr><td>Iluminación y ventilación</td><td>A.020 art. 12.4: 10 % / 5 %</td><td>Cocina + sala + comedor 6.3 % / 3.1 %</td><td class="st-bad">NO CUMPLE (alternativas A, B, C)</td></tr>
+<tr><td>Baño común sin vano</td><td>A.010 art. 38.1; A.020 art. 11.3</td><td>Ducto 0.50 x 0.40 m hasta azotea + extractor</td><td class="st-pend">PENDIENTE (dimensión del ducto)</td></tr>
+<tr><td>Aparatos sanitarios</td><td>A.020 art. 23.1, Cuadro 8</td><td>Inodoro, lavatorio, ducha; lavadero en patio</td><td class="st-ok">CUMPLE</td></tr>
+<tr><td>Altura libre</td><td>A.020 art. 9.1: mín. 2.30 m</td><td>2.60 m (supuesto académico)</td><td class="st-ok">CUMPLE sobre supuesto</td></tr>
+<tr><td>Parapeto de azotea</td><td>A.020 art. 18.4: 1.10 m</td><td>1.10 m</td><td class="st-ok">CUMPLE (geométrico)</td></tr>
+          </tbody>
+        </table>
+        <p class="foot">Verificación geométrica sobre los planos; no equivale a una certificación ni a una aprobación municipal. 2 observaciones quedan pendientes y se detallan en la memoria descriptiva.</p>
+      </section>
+
+      <section class="slide s-split" data-section="Visualización" data-title="Modelo tridimensional">
+        <figure class="col media wide v3d" id="v3d" data-src="assets/modelo/vivienda-completo.glb">
+          <div class="v3d-stage">
+            <img class="v3d-poster" src="assets/renders/corte-longitudinal.webp" alt="Corte longitudinal del modelo 3D" data-zoom>
+          </div>
+          <div class="v3d-bar" hidden>
+            <button type="button" data-view="exterior" aria-pressed="true">Exterior</button>
+            <button type="button" data-view="nivel1" data-src="assets/modelo/vivienda-nivel1.glb" aria-pressed="false">1.er nivel</button>
+            <button type="button" data-view="nivel2" data-src="assets/modelo/vivienda-nivel2.glb" aria-pressed="false">2.º nivel</button>
+            <button type="button" data-view="superior" aria-pressed="false">Vista superior</button>
+            <button type="button" data-view="reset">Restablecer</button>
+            <span class="v3d-hint">Arrastra para girar · rueda o pellizco para acercar</span>
+          </div>
+          <figcaption class="v3d-cap">Corte longitudinal del modelo 3D</figcaption>
+        </figure>
+        <div class="col text narrow">
+          <p class="kicker">Modelo 3D</p>
+          <h2>Del plano al volumen</h2>
+          <p>Los botones de nivel retiran la losa superior para inspeccionar cada planta amoblada.</p>
+          <p class="note">Modelo simplificado para la web; las medidas se consultan en las láminas.</p>
+        </div>
+      </section>
+
+      <section class="slide s-gallery" data-section="Visualización" data-title="Exteriores">
+        <p class="kicker">Renders del modelo 3D</p>
+        <h2>Exteriores</h2>
+        <div class="gallery"><figure class="g-main"><img src="assets/renders/fachada-frontal-diurna.webp" alt="Fachada principal" data-zoom><figcaption>Fachada principal</figcaption></figure><figure><img src="assets/renders/fachada-frontal-nocturna.webp" alt="Fachada principal de noche" data-zoom loading="lazy"><figcaption>Fachada principal de noche</figcaption></figure><figure><img src="assets/renders/fachada-posterior.webp" alt="Fachada posterior" data-zoom loading="lazy"><figcaption>Fachada posterior</figcaption></figure><figure><img src="assets/renders/jardin-posterior.webp" alt="Jardín posterior" data-zoom loading="lazy"><figcaption>Jardín posterior</figcaption></figure><figure><img src="assets/renders/perspectiva-general.webp" alt="Perspectiva general" data-zoom loading="lazy"><figcaption>Perspectiva general</figcaption></figure></div>
+      </section>
+
+      <section class="slide s-gallery" data-section="Visualización" data-title="Interiores del primer nivel">
+        <p class="kicker">Renders del modelo 3D</p>
+        <h2>Interiores del primer nivel</h2>
+        <div class="gallery"><figure class="g-main"><img src="assets/renders/sala.webp" alt="Sala" data-zoom><figcaption>Sala</figcaption></figure><figure><img src="assets/renders/comedor.webp" alt="Comedor" data-zoom loading="lazy"><figcaption>Comedor</figcaption></figure><figure><img src="assets/renders/cocina.webp" alt="Cocina" data-zoom loading="lazy"><figcaption>Cocina</figcaption></figure><figure><img src="assets/renders/oficina.webp" alt="Oficina" data-zoom loading="lazy"><figcaption>Oficina</figcaption></figure><figure><img src="assets/renders/escalera-circulacion.webp" alt="Escalera y circulación" data-zoom loading="lazy"><figcaption>Escalera y circulación</figcaption></figure></div>
+      </section>
+
+      <section class="slide s-gallery" data-section="Visualización" data-title="Interiores del segundo nivel">
+        <p class="kicker">Renders del modelo 3D</p>
+        <h2>Interiores del segundo nivel</h2>
+        <div class="gallery"><figure class="g-main"><img src="assets/renders/dormitorio-principal.webp" alt="Dormitorio principal" data-zoom><figcaption>Dormitorio principal</figcaption></figure><figure><img src="assets/renders/dormitorio-secundario.webp" alt="Dormitorio secundario" data-zoom loading="lazy"><figcaption>Dormitorio secundario</figcaption></figure><figure><img src="assets/renders/bano.webp" alt="Baño" data-zoom loading="lazy"><figcaption>Baño</figcaption></figure><figure><img src="assets/renders/nivel-2-3d.webp" alt="Segundo nivel" data-zoom loading="lazy"><figcaption>Segundo nivel</figcaption></figure><figure><img src="assets/renders/corte-longitudinal.webp" alt="Corte longitudinal" data-zoom loading="lazy"><figcaption>Corte longitudinal</figcaption></figure></div>
+      </section>
+
+      <section class="slide s-video" data-section="Cierre" data-title="Recorrido virtual">
+        <video id="video" aria-label="Recorrido virtual de la vivienda" controls preload="none" playsinline poster="assets/video/poster.jpg">
+          <source src="assets/video/recorrido.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </section>
+
+    </div>
+    <button class="nav prev" id="btn-prev" aria-label="Diapositiva anterior">‹</button>
+    <button class="nav next" id="btn-next" aria-label="Diapositiva siguiente">›</button>
+  </main>
+  <div class="progress" aria-hidden="true"><div class="bar" id="bar"></div></div>
+</div>
+
+<div class="panel" id="index-panel" role="dialog" aria-modal="true" aria-label="Índice de diapositivas" hidden>
+  <div class="panel-box">
+    <div class="panel-head"><h2>Índice</h2><button class="tb-btn" id="btn-index-close" aria-label="Cerrar índice">✕</button></div>
+    <div id="index-list" class="index-list"></div>
+    <div class="panel-foot">
+      <button class="tb-btn" id="btn-restart2">⟲ Reiniciar desde la portada</button>
+      <span class="keys">← → espacio · F pantalla completa · I índice · ? ayuda · Esc cerrar</span>
+    </div>
+  </div>
+</div>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Visor de imagen" hidden>
+  <div class="viewer-canvas" id="viewer-canvas"><img id="viewer-img" alt=""></div>
+  <div class="viewer-bar">
+    <button class="tb-btn" id="v-out" aria-label="Alejar">−</button>
+    <button class="tb-btn" id="v-fit" aria-label="Ajustar a pantalla">Ajustar</button>
+    <button class="tb-btn" id="v-in" aria-label="Acercar">+</button>
+    <span class="v-cap" id="viewer-cap"></span>
+    <button class="tb-btn" id="v-close" aria-label="Volver a la presentación">✕ Volver</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+<div class="blackout" id="blackout" hidden><span>Pantalla en pausa · pulsa cualquier tecla</span></div>
+<div class="panel" id="help-panel" role="dialog" aria-modal="true" aria-label="Atajos de teclado" hidden>
+  <div class="panel-box help-box">
+    <div class="panel-head"><h2>Controles de exposición</h2><button class="tb-btn" id="btn-help-close" aria-label="Cerrar ayuda">✕</button></div>
+    <dl class="help-keys">
+      <dt>→ · Espacio · AvPág</dt><dd>Siguiente diapositiva</dd>
+      <dt>← · RePág</dt><dd>Anterior</dd>
+      <dt>↓ / ↑</dt><dd>Sección siguiente / anterior</dd>
+      <dt>Inicio / Fin</dt><dd>Primera / última</dd>
+      <dt>I</dt><dd>Índice</dd>
+      <dt>C</dt><dd>Alternar lámina y modelo 3D</dd>
+      <dt>F</dt><dd>Pantalla completa</dd>
+      <dt>T</dt><dd>Mostrar u ocultar el cronómetro (clic para reiniciar)</dd>
+      <dt>B</dt><dd>Pantalla negra para pausar la exposición</dd>
+      <dt>?</dt><dd>Esta ayuda</dd>
+      <dt>Esc</dt><dd>Cerrar menús, visor o pantalla negra</dd>
+    </dl>
+  </div>
+</div>
+<div class="portrait-hint" id="portrait-hint">Gira el dispositivo para ver la presentación en horizontal.</div>
+<script src="js/app.js"></script>
+</body>
+</html>
